@@ -2,9 +2,13 @@
 
 ## Useful Links
 https://lepture.com/en/2018/structure-of-a-flask-project
+
 https://github.com/hack4impact/flask-base/tree/master/app
+
 https://stackoverflow.com/questions/14415500/common-folder-file-structure-in-flask-app
+
 https://www.patricksoftwareblog.com/structuring-a-flask-project/
+
 
 ## Database
 
