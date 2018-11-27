@@ -53,12 +53,12 @@ https://www.patricksoftwareblog.com/structuring-a-flask-project/
         - GET (Admin)
         - POST (Admin)
 
-    - /users/<id>
+    - /users/\#id
         - GET (User, Admin)
         - DELETE (Admin)
         - UPDATE (User, Admin)
 
-    - /users/<id>/contracts
+    - /users/\#id/contracts
         - GET (User, Admin)
         - POST (Admin)
         - DELETE (Admin)
@@ -68,7 +68,7 @@ https://www.patricksoftwareblog.com/structuring-a-flask-project/
         - GET (User, Admin)
         - POST (Admin)
 
-    - /contracts/<id>
+    - /contracts/\#id
         - GET (User, Admin)
         - DELETE (Admin)
         - UPDATE (Admin)
