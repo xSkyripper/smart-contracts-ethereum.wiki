@@ -1,9 +1,12 @@
 # CryptoTax
 
 ## Useful Links
-https://lepture.com/en/2018/structure-of-a-flask-project
+https://github.com/hack4impact/flask-base
 
-https://github.com/hack4impact/flask-base/tree/master/app
+https://github.com/gtalarico/flask-vuejs-template
+
+
+https://lepture.com/en/2018/structure-of-a-flask-project
 
 https://stackoverflow.com/questions/14415500/common-folder-file-structure-in-flask-app
 
