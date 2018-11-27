@@ -12,6 +12,13 @@ https://stackoverflow.com/questions/14415500/common-folder-file-structure-in-fla
 
 https://www.patricksoftwareblog.com/structuring-a-flask-project/
 
+## TODO
+1. Create a better Flask server project structure
+1. Create database models
+1. Create routes (mocked)
+1. Create services (mocked)
+1. Create initial Vue.JS structure
+1. ... 
 
 ## Database
 
