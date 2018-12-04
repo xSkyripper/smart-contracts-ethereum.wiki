@@ -29,13 +29,19 @@ https://www.patricksoftwareblog.com/structuring-a-flask-project/
     - last_name
     - password
     - ethereum_id
+    - email
+    - password_hash
+    - role_id
     - contracts ( <—> Contracts table)
 
-- Admins
+- Role
     - id
-    - first_name
-    - last_name
-    - password
+    - name
+    - index
+    - default
+    - permissions
+    - users
+
 
 - Contracts
     - id
